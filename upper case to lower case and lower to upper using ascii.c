@@ -12,7 +12,7 @@ int main(){
         printf("uppercase:%c",ch);
     }
     else{
-        ("invalid character");
+       printf("invalid character");
     }
     return 0;
     
